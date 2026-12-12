@@ -6,6 +6,7 @@ bez účtu, datového importu nebo instalace závislostí.
 
 | Co si prohlédnout | Kde |
 | --- | --- |
+| Přepínatelné varianty a mobilní mockup | [Katalog variant](web/varianty.html) |
 | Úvod, kontakt, hlavička, navigace a patička | [Úvod](web/index.html), [Kontakt](web/kontakt.html) |
 | Karty a kompaktní ceník, detail s cenou i bez ceny | [Služby](web/sluzby.html), [Ceník](web/cenik.html) |
 | Archivy a samostatné detaily | [Články](web/blog.html), [Produkty](web/produkty.html), [Reference](web/reference.html), [Recenze](web/recenze.html) |

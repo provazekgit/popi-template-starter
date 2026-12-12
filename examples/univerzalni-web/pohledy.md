@@ -14,6 +14,12 @@
 | Formuláře | `form.page` | Kontakt, poptávka bez výběru, poptávka z produktu a služby, rezervace z detailu služby. |
 | Společné části | `header.part`, `parts.navigation` a `footer.part` | Značka, skupiny odkazů a společné kontakty. |
 
+V [katalogu variant](web/varianty.html) lze ověřit vzhled nad stejným obsahem.
+Sloupce služeb a mozaiky, typy podmenu a kompaktní formulář používají
+obdoby voleb z POPInet. Přehazování karet a seznamu u všech archivů
+je vizuální srovnání. Přesné varianty, které lze v katalogu použít,
+určuje manifest šablony. Tlačítka a mobilní mockup jsou návrhové ukázky.
+
 Pro pojmenování snímků spoj pohled, variantu a šířku, například
 `service.archive / karty / 390` a `service.archive / ceník / 1280`.
 Ukázky bez obrázků nebo s dlouhými názvy pocházejí ze stejné datové sady.
