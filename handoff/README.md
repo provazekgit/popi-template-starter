@@ -11,6 +11,8 @@
 | Kontaktní osoba | Uveď jen v soukromém předání |
 | Převzetí | Stav, revize, výsledek kontroly |
 
+Pro úvod, výpis a detail služeb v POPInet použij [zkrácené předání](popinet-sluzby.md).
+
 ## Vizuál a chování
 
 Sepiš barevné role, písmo a původ fontu, měřítko mezer,
@@ -30,4 +32,6 @@ Přilož náhledy nebo odkaz na označenou revizi. Výchozí varianta musí být
 - [ ] Navržené rozšíření mimo profil je označené k posouzení.
 
 Vlož export povolených podkladů do `source/` a snímky do `previews/`,
-nebo uveď odkazy. Manifest je volitelný pro návrháře.
+nebo uveď odkazy. V CSV je `missing_state` slovní popis pro návrháře,
+`fallback` volitelný identifikátor schválené náhrady pro manifest. Akci
+lze v CSV uvést i na řádku bez obsahového pole. Manifest je volitelný pro návrháře.
