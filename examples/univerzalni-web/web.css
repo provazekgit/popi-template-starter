@@ -33,10 +33,13 @@ dd { margin: 0 0 .55rem; }
 [data-menu="overlay"] .menu { inset-inline: 5%; top: 100%; grid-template-columns: repeat(3, minmax(0, 1fr)); }
 [data-menu="columns"] .menu { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .button.secondary { background: transparent; color: #17473d; border: 1px solid currentColor; }
-.phone-preview { width: min(100%, 390px); height: 565px; border: 1px solid #72857a; border-radius: .85rem; background: #f7f4ed; }
+.site-preview { display: block; width: 100%; height: 565px; margin: 0 0 2rem; border: 1px solid #72857a; border-radius: .85rem; background: #f7f4ed; }
 @media (max-width: 700px) {
   [data-archive-layout] { grid-template-columns: minmax(0, 1fr); }
   [data-mobile-layout="2"] { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   [data-menu] .menu { position: static; grid-template-columns: 1fr; min-width: 0; gap: .75rem; }
 }
 [data-form="compact"] .fields { max-width: 24rem; }
+.site-preview[data-device="phone"] { width: min(100%, 390px); }
+[data-detail="standard"] [data-view="service.single"] article { display: flex; flex-direction: column; }
+[data-detail="standard"] .service-description { order: -1; }

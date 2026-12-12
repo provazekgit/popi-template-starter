@@ -1,7 +1,8 @@
 # Univerzální ukázka · Ateliér Zelená dílna
 
 Použij `obsah.json` jako stejná fiktivní data pro všechny návrhové nástroje.
-Po rozbalení ZIPu otevři **`web/index.html`**. Ukázka běží offline,
+Po rozbalení ZIPu otevři **`web/varianty.html`** pro porovnání nebo
+**`web/index.html`** pro čistý pohled návštěvníka. Ukázka běží offline,
 bez účtu, datového importu nebo instalace závislostí.
 
 | Co si prohlédnout | Kde |
