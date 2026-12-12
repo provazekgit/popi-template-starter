@@ -1,8 +1,16 @@
-view,variant,component,slot,source,required,missing_state,action,notes
-home.page,studio-home,chef-hero,title,profile.publicName,yes,Projekt nemá připravený veřejný profil,contact.page,Výchozí úvod
-home.page,studio-home,chef-hero,desktopImage,home.hero.imageDesktop,no,Galerie a potom pozadí bez fotky,,
-home.page,studio-home,chef-hero,services,service.collection.public,no,Skrýt prázdnou nabídku,services.archive,
-service.archive,studio-list,service-card-grid,items,service.collection.public,yes,Zobrazit prázdný výpis,booking.availableServices,Jeden sloupec
-service.archive,studio-list,service-card-grid,serviceImage,service.image,no,Ikona služby,,
-service.single,studio-detail,service-detail,title,service.name,yes,Detail je dostupný pro existující položku,booking.currentService,
-service.single,studio-detail,service-detail,price,service.price,no,Zobrazit dostupné údaje,,
+view,variant,component,slot,source,required,missing_state,action,notes,fallback
+home.page,studio-home,chef-hero,title,profile.publicName,yes,Na úvodu se použije jméno projektu,contact.page,Výchozí úvod,
+home.page,studio-home,chef-hero,intro,profile.bio,no,Bez popisu,,,
+home.page,studio-home,chef-hero,desktopImage,home.hero.imageDesktop,no,Galerie a potom pozadí bez fotky,,,homepage-gallery
+home.page,studio-home,chef-hero,mobileImage,home.hero.imageMobile,no,Použít stávající pozadí bez samostatné mobilní fotografie,,,
+home.page,studio-home,chef-hero,services,service.collection.public,no,Skrýt prázdnou nabídku,services.archive,,
+home.page,studio-home,chef-hero,serviceImage,service.image,no,Ikona služby,,,service-icon
+home.page,studio-home,chef-hero,,,,,booking.availableServices,Rezervace dostupných služeb,
+service.archive,studio-list,service-card-grid,items,service.collection.public,yes,Zobrazit prázdný výpis,booking.availableServices,Jeden sloupec na mobilu i desktopu,
+service.archive,studio-list,service-card-grid,serviceImage,service.image,no,Ikona služby,,,service-icon
+service.single,studio-detail,service-detail,title,service.name,yes,Detail je dostupný pro existující položku,booking.currentService,,
+service.single,studio-detail,service-detail,summary,service.description,no,Skrýt chybějící popis,,,
+service.single,studio-detail,service-detail,body,service.detailedDescription,no,Skrýt chybějící podrobný popis,,,
+service.single,studio-detail,service-detail,price,service.price,no,Zobrazit dostupné údaje,,,
+service.single,studio-detail,service-detail,currency,service.currency,no,Měna jen vedle ceny,,,
+service.single,studio-detail,service-detail,duration,service.durationMin,no,Skrýt chybějící délku,,,

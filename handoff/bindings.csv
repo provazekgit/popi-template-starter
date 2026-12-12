@@ -1,2 +1,2 @@
-view,variant,component,slot,source,required,missing_state,action,notes
-home.page,,,"title",profile.publicName,yes,,,Doplň variantu a její výchozí chování
+view,variant,component,slot,source,required,missing_state,action,notes,fallback
+home.page,,,"title",profile.publicName,yes,,,Doplň variantu a její výchozí chování,
