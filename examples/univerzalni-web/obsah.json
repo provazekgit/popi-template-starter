@@ -1,0 +1,37 @@
+{
+  "profile": {
+    "name": "Ateliér Zelená dílna",
+    "intro": "Kurzy, konzultace a pomůcky pro pěstování v malém prostoru.",
+    "city": "Vzorové město",
+    "email": "dilna@example.invalid",
+    "hours": "Út–Pá 10–18"
+  },
+  "services": [
+    { "id": "balkon", "title": "Balkon od prvního truhlíku", "category": "Kurzy", "summary": "Praktický kurz pro začátečníky.", "body": "Společně vybereme nádoby a bylinky pro konkrétní množství světla.", "price": 850, "duration": 90, "visual": "leaf", "booking": true },
+    { "id": "konzultace", "title": "Konzultace pro malý prostor", "category": "Poradenství", "summary": "Plán podle dispozice a času, který máte.", "body": "Donesete náčrt nebo fotografie. Cena se domlouvá podle rozsahu.", "price": null, "duration": 45, "visual": null, "booking": false }
+  ],
+  "articles": [
+    { "id": "bylinky", "title": "Tři bylinky pro slunný balkon", "category": "Návody", "summary": "Rozmarýn, tymián a šalvěj použijete i v malé nádobě.", "body": "Nechte mezi rostlinami mezery a po výsadbě zalévejte ke kořenům.", "visual": "leaf" },
+    { "id": "stinne-okno", "title": "Jak rozvrhnout malý prostor u stinného okna, aby rostlinám zbylo místo i na další sezonu", "category": "Návody", "summary": "Ukázka delšího názvu bez obrázku.", "body": "Začněte s několika odolnými druhy a veďte si jednoduché poznámky, jak se jim daří.", "visual": null }
+  ],
+  "pages": [
+    { "id": "o-dilne", "title": "O dílně", "summary": "Místo pro první pokusy i zkušenější pěstitele.", "body": "V ukázkovém ateliéru pořádáme malé lekce a půjčujeme pomůcky." },
+    { "id": "spoluprace", "title": "Jak spolupráce probíhá", "summary": "Od krátké zprávy po plán výsadby.", "body": "Domluvíme cíl, vybereme vhodný termín a po setkání shrneme doporučení." }
+  ],
+  "references": [
+    { "id": "skolni-dvur", "title": "Záhon na školním dvoře", "summary": "Šest mobilních nádob pro výuku venku.", "body": "Fiktivní příklad projektu s jednoduchou závlahou a plánem střídání skupin.", "visual": "soil", "album": "dvur" },
+    { "id": "dvorek", "title": "Společný dvorek pro tři domácnosti", "summary": "Výsadba podle domluvených časových možností.", "body": "Ukázka reference bez fotografií. Popis vysvětlí průběh i výsledek." }
+  ],
+  "reviews": [
+    { "id": "lekce", "title": "Kurz pro začátečníky", "author": "Ukázková účastnice", "quote": "Odnesla jsem si jednoduchý plán pro čtyři truhlíky.", "rating": 5 },
+    { "id": "poradenstvi", "title": "Konzultace před výsadbou", "author": "Ukázkový účastník", "quote": "Termín se podařilo rychle domluvit a doporučení šla hned použít.", "rating": null }
+  ],
+  "products": [
+    { "id": "zapisnik", "title": "Pěstitelský zápisník", "category": "Pomůcky", "summary": "Tištěná sada pracovních listů.", "body": "Týdenní přehled pro zalévání, výsadbu a plán dalších kroků.", "price": 290, "visual": "paper" },
+    { "id": "sada", "title": "Ukázková sada štítků", "category": "Pomůcky", "summary": "Šest opakovaně použitelných štítků.", "body": "Cena a dostupnost po domluvě. Tento příklad nemá nákupní akci.", "price": null, "visual": null }
+  ],
+  "albums": [
+    { "id": "dvur", "title": "Školní dvůr", "summary": "Tři grafické zástupné obrázky.", "images": [{ "title": "Suchomilný záhon", "visual": "soil" }, { "title": "Výsadba u zdi", "visual": "leaf" }, { "title": "Plán záhonu", "visual": "paper" }] },
+    { "id": "priprava", "title": "Příprava nové sezony", "summary": "Album je zatím prázdné.", "images": [] }
+  ]
+}

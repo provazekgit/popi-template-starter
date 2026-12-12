@@ -1,0 +1,13 @@
+h1 { overflow-wrap: anywhere; max-width: 22ch; }
+.hero h1 { max-width: 12ch; }
+.card h2 { font-size: clamp(1.35rem, 3vw, 2rem); overflow-wrap: anywhere; }
+.sample { min-height: 7rem; border-radius: .55rem; margin-bottom: 1rem; background: #d8d1b3; }
+.sample.leaf { background: linear-gradient(140deg, #d8d1b3 45%, #21564a 45% 72%, #6a7751 72%); }
+.sample.soil { background: linear-gradient(165deg, #c89770 40%, #80583e 40% 73%, #3b5648 73%); }
+.sample.paper { background: linear-gradient(145deg, #f3e7d2 55%, #c3ad78 55% 65%, #675a40 65%); }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem; }
+.fields { max-width: 36rem; margin-top: 1rem; }
+.fields :is(select, textarea) { width: 100%; font: inherit; margin-bottom: 1rem; }
+.meta, dt { font-weight: 650; }
+dd { margin: 0 0 .55rem; }
+.menu a { min-width: 0; overflow-wrap: anywhere; }

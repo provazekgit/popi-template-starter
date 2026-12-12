@@ -12,6 +12,7 @@ další produkty POPI, které si doplní vlastní profil a validátor.
 | --- | --- |
 | Navrhnout vzhled a odevzdat podklady | [Návod pro návrhové nástroje](docs/navrhove-nastroje.md) a [předlohu předání](handoff/README.md) nebo [zkrácené předání pro služby](handoff/popinet-sluzby.md) |
 | Najít podporované pohledy, komponenty a varianty | [Profil POPInet](products/popinet/README.md) a [katalog pohledů](products/popinet/components.md) |
+| Navrhnout celý web v různých oborech | [Univerzální web s fiktivními daty a oborovými příklady](examples/univerzalni-web/README.md) |
 | Projít vyplněný příklad | [Studio služeb](examples/studio-sluzeb/README.md) a offline náhled `preview.html` v ZIPu |
 | Převést design do manifestu | [Manifest Studio služeb](examples/studio-sluzeb/manifest.json), [přehled příkladů](products/popinet/examples/README.md) a kontrolu níže |
 
