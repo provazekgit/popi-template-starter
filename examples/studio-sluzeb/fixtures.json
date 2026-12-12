@@ -1,0 +1,15 @@
+{
+  "profile": { "publicName": "Studio služeb", "bio": "Pomáháme malým týmům najít jednoduchý způsob práce.", "city": "Vzorové město" },
+  "services": [
+    { "name": "Úvodní konzultace", "category": "Poradenství", "price": 850, "currency": "CZK", "durationMin": 45, "image": null },
+    { "name": "Návrh postupu na míru", "category": "Návrhy", "price": 1450, "currency": "CZK", "durationMin": 90, "image": null }
+  ],
+  "articles": [{ "title": "Jak připravit dobré zadání", "excerpt": "Tři otázky, které pomohou před prvním setkáním." }],
+  "products": [{ "title": "Plánovací zápisník", "price": 290, "currency": "CZK" }],
+  "references": [{ "title": "Organizace pracovního týdne", "excerpt": "Příklad zjednodušení provozu fiktivního ateliéru." }],
+  "reviews": [{ "author": "Ukázkový klient", "quote": "Po konzultaci jsme měli srozumitelný postup.", "rating": 5 }],
+  "page": { "title": "Jak spolupráce funguje", "body": "Po úvodní konzultaci dostanete přehled dalších kroků." },
+  "contact": { "email": "studio@example.invalid", "hours": "Po–Pá 9–16", "map": null },
+  "gallery": [{ "title": "Pracovní postup", "image": null }],
+  "inquiry": { "source": "service.single", "selectedService": "Úvodní konzultace" }
+}

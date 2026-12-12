@@ -1,0 +1,15 @@
+name: Dotaz nebo návrh ke starteru
+description: Veřejný dotaz k návodu, příkladům nebo produktovému profilu
+body:
+  - type: input
+    id: profile
+    attributes:
+      label: Produkt a verze profilu
+      placeholder: POPInet · manifest 1.0
+  - type: textarea
+    id: description
+    attributes:
+      label: Dotaz nebo návrh
+      description: Pro příklady používejte fiktivní data. Zakázkové podklady předejte v soukromém kanálu.
+    validations:
+      required: true

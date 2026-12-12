@@ -1,0 +1,63 @@
+{
+  "formatVersion": "1.0",
+  "themeId": "studio-sluzeb",
+  "themeVersion": "1.0.0",
+  "catalog": {
+    "name": { "cs": "Studio služeb", "en": "Service Studio" },
+    "description": {
+      "cs": "Úvod s nabídkou služeb, seznam v jednom sloupci a detail s cenou v popředí.",
+      "en": "A service-led homepage, a single-column listing and pricing up front on detail pages."
+    }
+  },
+  "source": { "designId": "studio-sluzeb", "handoffRevision": "r1" },
+  "renderer": { "id": "popinet.sections", "minVersion": "1.0.0" },
+  "views": {
+    "home.page": {
+      "default": "studio-home",
+      "variants": {
+        "studio-home": {
+          "component": "chef-hero",
+          "bind": {
+            "title": "profile.publicName",
+            "intro": "profile.bio",
+            "desktopImage": "home.hero.imageDesktop",
+            "mobileImage": "home.hero.imageMobile",
+            "services": "service.collection.public",
+            "serviceImage": "service.image"
+          },
+          "actions": ["contact.page", "services.archive", "booking.availableServices"],
+          "fallbacks": { "desktopImage": "homepage-gallery", "serviceImage": "service-icon" }
+        }
+      }
+    },
+    "service.archive": {
+      "default": "studio-list",
+      "variants": {
+        "studio-list": {
+          "component": "service-card-grid",
+          "bind": { "items": "service.collection.public", "serviceImage": "service.image" },
+          "options": { "desktopColumns": 1, "mobileColumns": 1 },
+          "actions": ["booking.availableServices"],
+          "fallbacks": { "serviceImage": "service-icon" }
+        }
+      }
+    },
+    "service.single": {
+      "default": "studio-detail",
+      "variants": {
+        "studio-detail": {
+          "component": "service-detail",
+          "bind": {
+            "title": "service.name",
+            "summary": "service.description",
+            "body": "service.detailedDescription",
+            "price": "service.price",
+            "currency": "service.currency",
+            "duration": "service.durationMin"
+          },
+          "actions": ["booking.currentService"]
+        }
+      }
+    }
+  }
+}

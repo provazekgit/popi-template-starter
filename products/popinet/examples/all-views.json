@@ -1,0 +1,358 @@
+{
+  "formatVersion": "1.0",
+  "themeId": "ukazka-vsech-pohledu",
+  "themeVersion": "1.0.0",
+  "catalog": {
+    "name": {
+      "cs": "Ukázka všech pohledů",
+      "en": "All view examples"
+    },
+    "description": {
+      "cs": "Fiktivní příklad komponent a vazeb POPInet.",
+      "en": "Fictional example of POPInet components and bindings."
+    }
+  },
+  "source": {
+    "designId": "ukazka-vsech-pohledu",
+    "handoffRevision": "r1"
+  },
+  "renderer": {
+    "id": "popinet.sections",
+    "minVersion": "1.0.0"
+  },
+  "parts": {
+    "navigation": {
+      "default": "navigation.main",
+      "variants": {
+        "navigation.main": {
+          "component": "site-navigation",
+          "bind": {
+            "items": "navigation.project.items"
+          },
+          "options": {
+            "palette": "gastro-wine",
+            "font": "inter",
+            "density": "comfortable",
+            "submenuDisplay": "overlay",
+            "icons": "semantic",
+            "primaryLink": "contact"
+          }
+        },
+        "navigation.main.compact": {
+          "extends": "navigation.main",
+          "options": {
+            "palette": "gastro-wine-compact",
+            "font": "source-sans",
+            "density": "compact",
+            "submenuDisplay": "classic",
+            "icons": "project"
+          }
+        },
+        "navigation.main.groups": {
+          "extends": "navigation.main",
+          "options": {
+            "submenuDisplay": "columns",
+            "primaryLink": "services"
+          }
+        }
+      }
+    }
+  },
+  "placements": {
+    "home.page": {
+      "navigation": "navigation.main"
+    },
+    "service.archive": {
+      "navigation": "navigation.main.groups"
+    },
+    "service.single": {
+      "navigation": "navigation.main.compact"
+    }
+  },
+  "views": {
+    "home.page": {
+      "default": "photo-led",
+      "variants": {
+        "photo-led": {
+          "component": "chef-hero",
+          "bind": {
+            "title": "profile.publicName",
+            "intro": "profile.bio",
+            "desktopImage": "home.hero.imageDesktop",
+            "mobileImage": "home.hero.imageMobile",
+            "services": "service.collection.home",
+            "serviceImage": "service.image",
+            "process": "contentPage.assigned.process"
+          },
+          "actions": [
+            "contact.page",
+            "services.archive",
+            "booking.availableServices"
+          ],
+          "fallbacks": {
+            "desktopImage": "homepage-gallery",
+            "serviceImage": "service-icon"
+          }
+        },
+        "catalog-focus": {
+          "component": "salon-home",
+          "bind": {
+            "title": "profile.publicName",
+            "intro": "profile.bio",
+            "desktopImage": "home.hero.imageDesktop",
+            "mobileImage": "home.hero.imageMobile",
+            "services": "service.collection.home",
+            "serviceImage": "service.image",
+            "process": "contentPage.assigned.process"
+          },
+          "actions": [
+            "contact.page",
+            "services.archive",
+            "booking.availableServices"
+          ]
+        }
+      }
+    },
+    "service.archive": {
+      "default": "cards-wide",
+      "variants": {
+        "cards-wide": {
+          "component": "service-card-grid",
+          "bind": {
+            "items": "service.collection.public",
+            "serviceImage": "service.image",
+            "grouping": "service.category",
+            "duration": "service.durationMin",
+            "price": "service.price",
+            "currency": "service.currency"
+          },
+          "actions": [
+            "booking.availableServices"
+          ],
+          "options": {
+            "desktopColumns": 1,
+            "mobileColumns": 1
+          },
+          "fallbacks": {
+            "serviceImage": "service-icon"
+          }
+        },
+        "grouped-price-list": {
+          "component": "salon-price-list",
+          "bind": {
+            "items": "service.collection.public",
+            "serviceImage": "service.image",
+            "grouping": "service.category",
+            "duration": "service.durationMin",
+            "price": "service.price",
+            "currency": "service.currency"
+          },
+          "actions": [
+            "booking.availableServices"
+          ],
+          "options": {
+            "desktopColumns": 2,
+            "mobileColumns": 1
+          },
+          "fallbacks": {
+            "serviceImage": "text-only"
+          }
+        }
+      }
+    },
+    "service.single": {
+      "default": "facts-first",
+      "variants": {
+        "facts-first": {
+          "component": "service-detail",
+          "bind": {
+            "title": "service.name",
+            "summary": "service.description",
+            "body": "service.detailedDescription",
+            "price": "service.price",
+            "currency": "service.currency",
+            "duration": "service.durationMin"
+          },
+          "actions": [
+            "booking.currentService"
+          ]
+        }
+      }
+    },
+    "gallery.archive": {
+      "default": "mosaic",
+      "variants": {
+        "mosaic": {
+          "component": "portfolio-gallery",
+          "bind": {
+            "items": "gallery.collection.public"
+          },
+          "options": {
+            "desktopColumns": 3,
+            "mobileColumns": 2
+          }
+        },
+        "albums": {
+          "component": "portfolio-albums",
+          "bind": {
+            "items": "gallery.collection.public"
+          }
+        }
+      }
+    },
+    "blog.archive": {
+      "default": "article-list",
+      "variants": {
+        "article-list": {
+          "component": "blog-card-grid",
+          "bind": {
+            "items": "post.collection.public"
+          }
+        }
+      }
+    },
+    "blog.single": {
+      "default": "intro-first",
+      "variants": {
+        "intro-first": {
+          "component": "blog-detail",
+          "bind": {
+            "title": "post.title"
+          }
+        }
+      }
+    },
+    "product.archive": {
+      "default": "product-list",
+      "variants": {
+        "product-list": {
+          "component": "product-card-grid",
+          "bind": {
+            "items": "product.collection.public"
+          }
+        }
+      }
+    },
+    "product.single": {
+      "default": "details-first",
+      "variants": {
+        "details-first": {
+          "component": "product-detail",
+          "bind": {
+            "title": "product.title"
+          }
+        }
+      }
+    },
+    "reference.archive": {
+      "default": "reference-grid",
+      "variants": {
+        "reference-grid": {
+          "component": "reference-grid",
+          "bind": {
+            "items": "reference.collection.public"
+          }
+        }
+      }
+    },
+    "reference.single": {
+      "default": "story-first",
+      "variants": {
+        "story-first": {
+          "component": "reference-detail",
+          "bind": {
+            "title": "reference.title"
+          }
+        }
+      }
+    },
+    "review.archive": {
+      "default": "review-list",
+      "variants": {
+        "review-list": {
+          "component": "review-grid",
+          "bind": {
+            "items": "review.collection.public"
+          }
+        }
+      }
+    },
+    "review.single": {
+      "default": "quote-first",
+      "variants": {
+        "quote-first": {
+          "component": "review-detail",
+          "bind": {
+            "quote": "review.text"
+          }
+        }
+      }
+    },
+    "page.single": {
+      "default": "page-intro",
+      "variants": {
+        "page-intro": {
+          "component": "page-detail",
+          "bind": {
+            "title": "page.title"
+          }
+        }
+      }
+    },
+    "contact.page": {
+      "default": "contact-stack",
+      "variants": {
+        "contact-stack": {
+          "component": "contact-page",
+          "bind": {
+            "provider": "profile.publicName"
+          }
+        }
+      }
+    },
+    "map.block": {
+      "default": "map-compact",
+      "variants": {
+        "map-compact": {
+          "component": "contact-map",
+          "bind": {
+            "map": "contact.map"
+          }
+        }
+      }
+    },
+    "form.page": {
+      "default": "form-card",
+      "variants": {
+        "form-card": {
+          "component": "public-form",
+          "bind": {
+            "context": "form.context"
+          }
+        }
+      }
+    },
+    "header.part": {
+      "default": "compact-header",
+      "variants": {
+        "compact-header": {
+          "component": "site-header",
+          "bind": {
+            "navigation": "site.navigation"
+          }
+        }
+      }
+    },
+    "footer.part": {
+      "default": "compact-footer",
+      "variants": {
+        "compact-footer": {
+          "component": "site-footer",
+          "bind": {
+            "footer": "site.footer"
+          }
+        }
+      }
+    }
+  }
+}

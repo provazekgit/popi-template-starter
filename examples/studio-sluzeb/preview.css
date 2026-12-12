@@ -1,0 +1,56 @@
+* { box-sizing: border-box; }
+:root { color-scheme: light; background: #f7f4ed; color: #172f2a; font: 100%/1.6 system-ui, sans-serif; }
+body { margin: 0; }
+a { color: #16483d; text-underline-offset: .2em; }
+a:focus-visible, summary:focus-visible, input:focus-visible { outline: 3px solid #8e451d; outline-offset: 3px; }
+.skip { position: absolute; transform: translateY(-150%); }
+.skip:focus { transform: none; padding: 1rem; background: white; z-index: 3; }
+.masthead, footer { padding: clamp(1rem, 3vw, 2rem) max(1.25rem, calc((100% - 72rem) / 2)); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem 2rem; }
+.masthead { border-bottom: 1px solid #c9cabc; }
+.brand { font: 700 1.4rem Georgia, serif; text-decoration: none; }
+nav { display: flex; gap: .65rem 1.4rem; align-items: center; flex-wrap: wrap; }
+nav details { position: relative; }
+summary { cursor: pointer; }
+.menu { position: absolute; right: 0; top: 100%; z-index: 2; background: #fffaf0; border: 1px solid #aeb8a9; border-radius: .8rem; display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem; min-width: 16rem; padding: 1rem; box-shadow: 0 .75rem 2rem #172f2a20; }
+.menu a { display: block; }
+.menu h2 { font: 600 .85rem system-ui; margin: 0 0 .5rem; }
+main { width: min(100% - 2.5rem, 72rem); margin: auto; }
+.hero, .detail { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1rem, 5vw, 5rem); align-items: center; }
+.hero { min-height: 31rem; padding: clamp(2.5rem, 8vw, 8rem) 0; }
+.eyebrow { font-size: .79rem; text-transform: uppercase; letter-spacing: .12em; font-weight: 720; color: #63402c; margin: 0 0 .7rem; }
+h1, h2 { font-family: Georgia, serif; line-height: 1.08; letter-spacing: -.025em; margin: 0; }
+h1 { font-size: clamp(2.75rem, 7vw, 5.7rem); max-width: 11ch; }
+h2 { font-size: clamp(2rem, 4vw, 3.35rem); }
+h3 { line-height: 1.25; margin: 0 0 .55rem; }
+p { margin: .55rem 0 1rem; }
+.lead { font-size: 1.13rem; max-width: 37ch; margin: 1.2rem 0; }
+.button, button { display: inline-block; padding: .7rem 1.1rem; border-radius: 2rem; border: 0; font: inherit; font-weight: 700; background: #17473d; color: #fff; text-decoration: none; }
+button:disabled { background: #dae0d6; color: #3a4d45; }
+.cover { min-height: 24rem; width: 100%; background: #d8d1b3; border-radius: 48% 48% 10% 12%; position: relative; overflow: hidden; isolation: isolate; }
+.cover span { position: absolute; width: 55%; aspect-ratio: 1 / 1; background: #21564a; border-radius: 48% 52% 55% 45%; bottom: -6%; left: 2%; }
+.cover span:nth-child(2) { bottom: 20%; left: 37%; background: #b16740; }
+.cover span:nth-child(3) { bottom: -15%; left: 56%; background: #6a7751; }
+.section { border-top: 1px solid #c9cabc; padding: clamp(2rem, 5vw, 4rem) 0; }
+.stack, .cards { margin-top: 1.25rem; display: grid; gap: .75rem; }
+.cards { grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); }
+.service, .card, .facts, .callout { padding: 1.2rem; background: #fffaf1; border: 1px solid #d2d3c4; border-radius: .85rem; }
+.service { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; align-items: center; justify-content: space-between; }
+.service p, .card p:last-child { margin-bottom: 0; }
+.facts { display: grid; grid-template-columns: 1fr 1fr; margin: 0; }
+.facts dd { margin: 0; font-weight: 700; }
+.example { margin-top: .9rem; }
+.swatches { display: flex; gap: .4rem; }
+.swatches span { border-radius: .4rem; flex: 1; min-height: 3.4rem; background: #b16740; }
+.swatches span:nth-child(2) { background: #21564a; }
+.swatches span:nth-child(3) { background: #d8d1b3; }
+label { display: block; font-weight: 650; }
+input { width: 100%; background: white; border: 1px solid #72857a; border-radius: .45rem; color: inherit; font: inherit; padding: .5rem; }
+.hint { color: #75391c; font-size: .9rem; }
+footer { background: #173d35; color: #fbf8ed; }
+footer p { margin: 0; }
+footer a { color: #fbf8ed; }
+@media (max-width: 700px) {
+  .hero, .detail { grid-template-columns: minmax(0, 1fr); }
+  .cover { min-height: 13rem; }
+  .menu { position: static; grid-template-columns: 1fr; min-width: min(65vw, 16rem); gap: .75rem; }
+}

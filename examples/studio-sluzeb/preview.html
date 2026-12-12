@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Studio služeb · POPI Template Starter</title>
+  <link rel="stylesheet" href="preview.css">
+</head>
+<body>
+  <a class="skip" href="#obsah">Přejít na obsah</a>
+  <header class="masthead" data-view="header.part">
+    <a class="brand" href="#obsah">Studio služeb</a>
+    <nav data-view="navigation.part" aria-label="Hlavní navigace">
+      <a href="#sluzby">Služby</a>
+      <details>
+        <summary>Další stránky</summary>
+        <div class="menu">
+          <div><h2>Obsah</h2><a href="#clanky">Články</a><a href="#produkty">Produkty</a></div>
+          <div><h2>Důvěra</h2><a href="#reference">Reference</a><a href="#recenze">Recenze</a></div>
+        </div>
+      </details>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+  </header>
+
+  <main id="obsah">
+    <section class="hero" data-view="home.page" aria-labelledby="main-title">
+      <div>
+        <p class="eyebrow">Poradenství pro malé týmy</p>
+        <h1 id="main-title">Práce, která má jasný postup.</h1>
+        <p class="lead">Pomáháme malým týmům najít jednoduchý způsob práce. Začněte úvodní konzultací a domluvte si další krok.</p>
+        <a class="button" href="#sluzby">Prohlédnout služby</a>
+      </div>
+      <div class="cover" aria-hidden="true"><span></span><span></span><span></span></div>
+    </section>
+
+    <section id="sluzby" class="section" data-view="service.archive">
+      <p class="eyebrow">Nabídka</p>
+      <h2>Služby</h2>
+      <div class="stack">
+        <article class="service">
+          <div><h3><a href="#konzultace">Úvodní konzultace</a></h3><p>Poradenství · 45 min</p></div>
+          <strong>850 Kč</strong>
+        </article>
+        <article class="service">
+          <div><h3>Návrh postupu na míru</h3><p>Návrhy · 90 min</p></div>
+          <strong>1 450 Kč</strong>
+        </article>
+      </div>
+      <details class="example"><summary>Prázdný výsledek filtru</summary><p>Nenašli jsme služby v této kategorii. Zkuste zobrazit všechny služby.</p></details>
+    </section>
+
+    <section id="konzultace" class="section detail" data-view="service.single">
+      <div><p class="eyebrow">Detail služby</p><h2>Úvodní konzultace</h2><p>Společně pojmenujeme výzvu a vybereme první krok.</p><a class="button" href="#formular">Otevřít ukázku poptávky</a></div>
+      <dl class="facts"><dt>Cena</dt><dd>850 Kč</dd><dt>Délka</dt><dd>45 min</dd><dt>Kategorie</dt><dd>Poradenství</dd></dl>
+    </section>
+
+    <section class="section" aria-labelledby="examples">
+      <p class="eyebrow">Další pohledy</p>
+      <h2 id="examples">Příklady stránek a stavů</h2>
+      <div class="cards">
+        <article class="card" id="clanky" data-view="blog.archive"><h3>Výpis článků</h3><a href="#clanek">Jak připravit dobré zadání</a><p>Tři otázky před prvním setkáním.</p></article>
+        <article class="card" id="clanek" data-view="blog.single"><h3>Jak připravit dobré zadání</h3><p>Začněte cílem, očekáváním a tím, jak ověříte výsledek.</p></article>
+        <article class="card" id="produkty" data-view="product.archive"><h3>Výpis produktů</h3><a href="#produkt">Plánovací zápisník</a><p>290 Kč</p></article>
+        <article class="card" id="produkt" data-view="product.single"><h3>Plánovací zápisník</h3><p>Tištěná pomůcka na týdenní plán.</p><strong>290 Kč</strong></article>
+        <article class="card" id="reference" data-view="reference.archive"><h3>Výpis referencí</h3><a href="#reference-detail">Organizace pracovního týdne</a></article>
+        <article class="card" id="reference-detail" data-view="reference.single"><h3>Organizace pracovního týdne</h3><p>Fiktivní příklad zjednodušení provozu malého ateliéru.</p></article>
+        <article class="card" id="recenze" data-view="review.archive"><h3>Výpis recenzí</h3><a href="#recenze-detail">Recenze od ukázkového klienta</a></article>
+        <article class="card" id="recenze-detail" data-view="review.single"><h3>Detail recenze</h3><blockquote>Po konzultaci jsme měli srozumitelný postup.</blockquote><p>Ukázkový klient · 5 z 5</p></article>
+        <article class="card" data-view="gallery.archive"><h3>Galerie a album</h3><div class="swatches" aria-hidden="true"><span></span><span></span><span></span></div><p>Pracovní postup · ukázka tří rozdílných ploch.</p></article>
+        <article class="card" data-view="page.single"><h3>Jak spolupráce funguje</h3><p>Po úvodní konzultaci dostanete přehled dalších kroků.</p><p class="callout">Příklad znovupoužitelné sekce · První kroky</p></article>
+      </div>
+    </section>
+
+    <section id="kontakt" class="section detail" data-view="contact.page">
+      <div><p class="eyebrow">Kontakt</p><h2>Domluvme termín</h2><p>Vzorové město · Po–Pá 9–16</p><p>studio@example.invalid</p></div>
+      <aside class="callout" data-view="map.block"><h3>Mapa</h3><p>Mapa je dostupná po udělení souhlasu.</p><p>V této ukázce mapový podklad chybí.</p></aside>
+    </section>
+
+    <section id="formular" class="section detail" data-view="form.page">
+      <div><p class="eyebrow">Poptávka</p><h2>Napište nám</h2><p>Na detailu služby je v ukázce předvybrána Úvodní konzultace. Odeslání je vypnuté.</p></div>
+      <div class="card">
+        <p><label for="sluzba">Služba</label><input id="sluzba" readonly value="Úvodní konzultace"></p>
+        <p><label for="email">E-mail</label><input id="email" type="email" placeholder="např. klient@example.invalid" aria-describedby="email-hint"></p>
+        <p id="email-hint" class="hint">Validační stav · zadejte e-mail ve správném formátu.</p>
+        <button type="button" disabled>Odeslat poptávku</button>
+        <details class="example"><summary>Potvrzení ve veřejném formuláři</summary><p>Děkujeme. Poptávka byla přijata.</p></details>
+      </div>
+    </section>
+  </main>
+
+  <footer data-view="footer.part"><div><strong>Studio služeb</strong><p>Fiktivní offline příklad pro POPI Template Starter</p></div><a href="#obsah">Zpět nahoru</a></footer>
+</body>
+</html>

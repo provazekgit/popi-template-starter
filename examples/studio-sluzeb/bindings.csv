@@ -1,0 +1,8 @@
+view,variant,component,slot,source,required,missing_state,action,notes
+home.page,studio-home,chef-hero,title,profile.publicName,yes,Projekt nemá připravený veřejný profil,contact.page,Výchozí úvod
+home.page,studio-home,chef-hero,desktopImage,home.hero.imageDesktop,no,Galerie a potom pozadí bez fotky,,
+home.page,studio-home,chef-hero,services,service.collection.public,no,Skrýt prázdnou nabídku,services.archive,
+service.archive,studio-list,service-card-grid,items,service.collection.public,yes,Zobrazit prázdný výpis,booking.availableServices,Jeden sloupec
+service.archive,studio-list,service-card-grid,serviceImage,service.image,no,Ikona služby,,
+service.single,studio-detail,service-detail,title,service.name,yes,Detail je dostupný pro existující položku,booking.currentService,
+service.single,studio-detail,service-detail,price,service.price,no,Zobrazit dostupné údaje,,
